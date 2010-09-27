@@ -39,7 +39,7 @@ django-registration (though you may want to disable open registration if you do 
 
 1) Put django-todo/todo somewhere on your Python path, or install via pip:
 
-pip install -e git+git://github.com/shacker/django-todo.git#egg=django_todo
+    pip install -e git+git://github.com/shacker/django-todo.git#egg=django_todo
 
 
 2) In settings.py:
