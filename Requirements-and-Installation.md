@@ -1,0 +1,78 @@
+# Requirements
+
+Before installing django-todo:
+
+1) Have an existing Django project site, with media and templates dirs wired up and working. 
+
+2) To take advantage of the ajaxy stuff, you'll need a reference to the main jquery 
+library and jquery-ui (http://jqueryui.com/download) in your project templates. You'll
+also need the jquery-datepicker module (http://jqueryui.com/demos/datepicker/).
+
+django-todo supplies an additional jquery module in its own media subdirectory but 
+assumes that jquery and jquery-ui are already present. Your project templates should 
+include something like this in the head:
+
+```html
+<link type="text/css" href="{{MEDIA_URL}}js/jquery-ui-1.7.1.custom.css" rel="Stylesheet" />
+<script type="text/javascript" src="{{MEDIA_URL}}js/jquery-1.3.2.min.js"></script>
+<script type="text/javascript" src="{{MEDIA_URL}}js/ui.core.js"></script>
+<script src="{{MEDIA_URL}}js/ui.datepicker.js" type="text/javascript"></script>
+```
+
+Tweak as necessary. 
+
+django-todo pages that require it will insert additional CSS/JavaScript into page heads,
+so your project's base templates must include:
+
+{% block extrahead %}{% endblock %}
+
+
+3) All views are login-required. Unauthenticated users will be redirected to the default /accounts/login.
+All tasks are "created by" the current user and "assigned to" a specific user (default is same user).
+Therefore, you must have a user authentication system (login/logout system) working first. 
+You can build it yourself per http://docs.djangoproject.com/en/dev/topics/auth/ , or use 
+django-registration (though you may want to disable open registration if you do that).
+
+4) Make sure your project is [[set up to send  email|http://docs.djangoproject.com/en/dev/ref/settings/#email-host]].
+
+# Installation
+
+1) Put django-todo/todo somewhere on your Python path, or install via pip:
+
+pip install -e git+git://github.com/shacker/django-todo.git#egg=django_todo
+
+
+2) In settings.py:
+
+    INSTALLED_APPS = (
+        ...
+        'todo',
+    )    
+
+
+3) Create database tables:
+	python manage.py syncdb
+
+
+4) Add to your URL conf:
+	(r'^todo/', include('todo.urls')),
+
+
+5) Connect up the distributed media and templates:
+
+    Either copy django-todo's media/todo into your project media dir, or create a symlink:
+
+    cd /path/to/myproject/media
+    ln -s /path/to/django-todo/todo/media/todo todo
+
+
+django-todo provides a fully working set of templates. These will work as-is,  or you can override them selectively by creating templates of the same name in a templates/todo directory.
+
+
+7) Add two links to your site's navigation system:
+```html
+        <a href="{% url todo-lists %}">To-do Lists</a>
+        <a href="{% url todo-mine %}">My Tasks</a>
+```
+
+8) Log in and access /todo
