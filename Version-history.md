@@ -1,4 +1,4 @@
-1.2 - Added CSRF protection to all sample templates. Added integrated search function. Now showing the ration of completed/total items for each
+1.2 - Added CSRF protection to all sample templates. Added integrated search function. Now showing the ratio of completed/total items for each
 list. Better separation of media and templates. Cleaned up Item editing form (removed extraneous fields). Re-assigning tasks now properly limits
 the list of assignees. Moved project to github.
 
