@@ -45,6 +45,12 @@ django-registration (though you may want to disable open registration if you do 
 
 1) Put django-todo/todo somewhere on your Python path, or install via pip:
 
+Latest stable version from PyPI:
+
+    pip install django-todo
+
+Alternatively, if you want to install the development version from the repository:
+
     pip install -e git+git://github.com/shacker/django-todo.git#egg=django_todo
 
 
@@ -57,20 +63,16 @@ django-registration (though you may want to disable open registration if you do 
 
 
 3) Create database tables:
+
 	python manage.py syncdb
 
 
 4) Add to your URL conf:
+
 	(r'^todo/', include('todo.urls')),
 
 
-5) Connect up the distributed media and templates:
-
-    Either copy django-todo's media/todo into your project media dir, or create a symlink:
-
-    cd /path/to/myproject/media
-    ln -s /path/to/django-todo/todo/media/todo todo
-
+5) Override the templates (if needed):
 
 django-todo provides a fully working set of templates. These will work as-is,  or you can override them selectively by creating templates of the same name in a templates/todo directory.
 
