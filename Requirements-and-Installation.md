@@ -24,14 +24,13 @@ Tweak as necessary.
 django-todo pages that require it will insert additional CSS/JavaScript into page heads,
 so your project's base templates must include:
 
-{% block extrahead %}{% endblock %}
+`{% block extrahead %}{% endblock %}`
 
 Note that django-todo comes with its own todo/base.html, which extends your master base.html. All content lives inside of:
 
-{% block content %}{% endblock %}
+`{% block content %}{% endblock %}`
 
-f you use some other name for your main content area, you'll need to override and alter the provided templates.
-
+If you use some other name for your main content area, you'll need to override and alter the provided templates.
 
 3) All views are login-required. Unauthenticated users will be redirected to the default /accounts/login.
 All tasks are "created by" the current user and "assigned to" a specific user (default is same user).
@@ -85,4 +84,4 @@ django-todo provides a fully working set of templates. These will work as-is,  o
 
 8) Log in and access /todo
 
-9) If you have a need to let "outsiders" (people not in your main groups) file tickets, django-todo provides a view for this purpose: todo.views.external_add maps to /ticket/add and todo/add_external_task.html . It's currently hard-wired to file tickets into a specific list; if you use it, you'll need to update the ID of the list it files to. This is useful for allowing public or semi-public ticket filing.
+9) If you have a need to let "outsiders" (people not in your main groups) file tickets, django-todo provides a view for this purpose: `todo.views.external_add` maps to `/ticket/add` and `todo/add_external_task.html`. It's currently hard-wired to file tickets into a specific list; if you use it, you'll need to update the ID of the list it files to. This is useful for allowing public or semi-public ticket filing.
