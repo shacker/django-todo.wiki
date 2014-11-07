@@ -71,7 +71,19 @@ Alternatively, if you want to install the development version from the repositor
 	(r'^todo/', include('todo.urls')),
 
 
-5) Override the templates (if needed):
+5) django-todo makes heavy use of the Django `messages` system. Make sure you have something like this in your `base.html`:
+
+```
+{% if messages %}
+    {% for message in messages %}
+      <div {% if message.tags %} class="alert alert-{{ message.tags }}"{% endif %}>
+          <strong>{{ message }}</strong>
+      </div>
+    {% endfor %}
+{% endif %}
+```
+
+6) Override the templates (if needed):
 
 django-todo provides a fully working set of templates. These will work as-is,  or you can override them selectively by creating templates of the same name in a templates/todo directory.
 
