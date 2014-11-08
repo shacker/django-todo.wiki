@@ -34,11 +34,8 @@ If you use some other name for your main content area, you'll need to override a
 
 Provided templates are bare bones, and are meant as starting points only. It is assumed that you'll probably want to copy the entire templates directory into your project for customization. The bundled templates *no longer provide* any stylistic choices (hint - with a bit of tweaking, they look great with Bootstrap styles).
 
-3) All views are login-required. Unauthenticated users will be redirected to the default /accounts/login.
-All tasks are "created by" the current user and "assigned to" a specific user (default is same user).
-Therefore, you must have a user authentication system (login/logout system) working first. 
-You can build it yourself per http://docs.djangoproject.com/en/dev/topics/auth/ , or use 
-django-registration (though you may want to disable open registration if you do that).
+3) All views are login-required and unauthenticated users will be redirected to the default `/accounts/login`.
+Therefore, you must have a user authentication system (login/logout system) working first. All tasks are "created by" the current user and "assigned to" a specific user (default is same user).
 
 4) Make sure your project is [[set up to send  email|http://docs.djangoproject.com/en/dev/ref/settings/#email-host]].
 
@@ -52,8 +49,7 @@ Latest stable version from PyPI:
 
 Alternatively, if you want to install the development version from the repository:
 
-    pip install -e git+git://github.com/shacker/django-todo.git#egg=django_todo
-
+    pip install git+git://github.com/shacker/django-todo.git#egg=django_todo
 
 2) In settings.py:
 
@@ -65,7 +61,7 @@ Alternatively, if you want to install the development version from the repositor
 
 3) Create database tables:
 
-	python manage.py syncdb
+	python manage.py migrate todo
 
 
 4) Add to your URL conf:
@@ -96,6 +92,6 @@ django-todo provides a fully working set of templates. These will work as-is,  o
         <a href="{% url todo-mine %}">My Tasks</a>
 ```
 
-8) Log in and access /todo
+8) Log in and access `/todo`
 
-9) If you have a need to let "outsiders" (people not in your main groups) file tickets, django-todo provides a view for this purpose: `todo.views.external_add` maps to `/ticket/add` and `todo/add_external_task.html`. It's currently hard-wired to file tickets into a specific list; if you use it, you'll need to update the ID of the list it files to. This is useful for allowing public or semi-public ticket filing.
+9) If you have a need to let "outsiders" (people not in your main groups) file tickets, django-todo provides a view for this purpose: `todo.views.external_add` maps to `/ticket/add`, using template `todo/add_external_task.html`. It's currently hard-wired to file tickets into a specific list; if you use it, you'll need to update the ID of the list it files to. This is useful for allowing public or semi-public ticket filing.
