@@ -8,14 +8,14 @@ Before installing django-todo:
 library and jquery-ui (http://jqueryui.com/download) in your project templates. You'll
 also need the jquery-datepicker module (http://jqueryui.com/demos/datepicker/).
 
-django-todo supplies an additional jquery module in its own media subdirectory but 
-assumes that jquery and jquery-ui are already present. Your project templates should 
+django-todo supplies a small jquery plugin (for drag-and-drop table sorting) in its own media subdirectory but 
+assumes that jquery, jquery-ui, and jquery-datepicker are already present. Your project templates should 
 include something like this in the head:
 
 ```html
-<link type="text/css" href="{{MEDIA_URL}}js/jquery-ui-1.7.1.custom.css" rel="Stylesheet" />
 <script type="text/javascript" src="{{MEDIA_URL}}js/jquery-1.3.2.min.js"></script>
 <script type="text/javascript" src="{{MEDIA_URL}}js/ui.core.js"></script>
+<link type="text/css" href="{{MEDIA_URL}}js/jquery-ui-1.7.1.custom.css" rel="Stylesheet" />
 <script src="{{MEDIA_URL}}js/ui.datepicker.js" type="text/javascript"></script>
 ```
 
