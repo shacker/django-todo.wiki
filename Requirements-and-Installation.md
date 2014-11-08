@@ -37,6 +37,10 @@ Therefore, you must have a user authentication system (login/logout system) work
 
 4) Make sure your project is [[set up to send  email|http://docs.djangoproject.com/en/dev/ref/settings/#email-host]].
 
+5) Make sure you've installed the Django "sites" system and have specified the default site in settings, e.g.:
+
+`SITE_ID = 1`
+
 # Installation
 
 1) Put django-todo/todo somewhere on your Python path, or install via pip:
