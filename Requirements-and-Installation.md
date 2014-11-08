@@ -95,3 +95,27 @@ Alternatively, if you want to install the development version from the repositor
 8) Log in and access `/todo`
 
 9) If you have a need to let "outsiders" (people not in your main groups) file tickets, django-todo provides a view for this purpose: `todo.views.external_add` maps to `/ticket/add`, using template `todo/add_external_task.html`. It's currently hard-wired to file tickets into a specific list; if you use it, you'll need to update the ID of the list it files to. This is useful for allowing public or semi-public ticket filing.
+
+# Settings
+
+Add the following options to `settings.py` and configure as needed:
+
+```
+# Restrict access to todo lists/views to `is_staff()` users.
+# False here falls back to `is_authenticated()` users.
+TODO_STAFF_ONLY = True
+
+# If you use the "public" ticket filing option, to whom should these tickets be assigned?
+# Must be a valid username in your system. If unset, unassigned tickets go to the first superuser.
+TODO_DEFAULT_ASSIGNEE = 'johndoe'
+
+# If you use the "public" ticket filing option, to which list should these tickets be saved?
+# Defaults to first list found, which is probably not what you want!
+TODO_DEFAULT_LIST_ID = 23
+
+# If you use the "public" ticket filing option, to which *named URL* should the user be
+# redirected after submitting? (since they can't see the rest of the ticket system).
+# Defaults to "/"
+TODO_PUBLIC_SUBMIT_REDIRECT = 'dashboard'
+
+```
