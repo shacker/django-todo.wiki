@@ -32,8 +32,6 @@ Note that django-todo comes with its own todo/base.html, which extends your mast
 
 If you use some other name for your main content area, you'll need to override and alter the provided templates.
 
-Provided templates are bare bones, and are meant as starting points only. It is assumed that you'll probably want to copy the entire templates directory into your project for customization. The bundled templates *no longer provide* any stylistic choices (hint - with a bit of tweaking, they look great with Bootstrap styles).
-
 3) All views are login-required and unauthenticated users will be redirected to the default `/accounts/login`.
 Therefore, you must have a user authentication system (login/logout system) working first. All tasks are "created by" the current user and "assigned to" a specific user (default is same user).
 
@@ -81,9 +79,7 @@ Alternatively, if you want to install the development version from the repositor
 {% endif %}
 ```
 
-6) Override the templates (if needed):
-
-django-todo provides a fully working set of templates. These will work as-is,  or you can override them selectively by creating templates of the same name in a templates/todo directory.
+6) Override the templates (if needed). Provided templates are bare bones, and are meant as starting points only. It is assumed that you'll probably want to copy the entire templates directory into your project for customization. The bundled templates *no longer provide* any stylistic choices (hint - with a bit of tweaking, they look great with Bootstrap styles).
 
 
 7) Add two links to your site's navigation system:
