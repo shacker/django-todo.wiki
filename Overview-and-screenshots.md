@@ -5,11 +5,12 @@ The assumption is that your organization/publication/company has multiple groups
 You must have at least one Group set up in Django admin, and that group must have at least one User as a member. This is true even if you're the sole user of django-todo. 
 
 Users can view and modify all to-do lists belonging to their group(s). 
-Only users with is_staff() can delete lists. 
+Only users with `is_staff()` can delete lists. 
 
 Identical list names can exist in different groups, but not in the same group.
 
 Emails are generated to the assigned-to person when new tasks are created. 
+
 
 Comment threads can be added to tasks. Each participant in a thread receives email when new comments are added.
 
@@ -22,6 +23,8 @@ Comment threads can be added to tasks. Each participant in a thread receives ema
 django-todo is auth-only. You must set up a login system and at least one group before deploying.
 
 [[http://birdhouse.org/software/wp-content/uploads/2008/09/django-todo-login.png]]
+
+[[http://birdhouse.org/software/wp-content/uploads/2008/09/tasks-permissions.png]]
 
 ## List of lists
 
@@ -41,9 +44,14 @@ Filter across all groups and lists for tasks assigned to the current user.
 
 [[http://birdhouse.org/software/wp-content/uploads/2008/09/django-todo-mytasks.png]]
 
+Styled with Bootstrap:
+[[http://birdhouse.org/software/wp-content/uploads/2008/09/tasks-assigned.png]]
+
 ## JQuery datepicker
 
 Make due date entry easier with JQuery date picker 
+
+[[http://birdhouse.org/software/wp-content/uploads/2008/09/tasks-new.png]]
 
 [[http://birdhouse.org/software/wp-content/uploads/2008/09/main.png]]
 
@@ -53,4 +61,8 @@ Modify details for a single task.
 
 [[http://birdhouse.org/software/wp-content/uploads/2008/09/django-todo-edittask.png]]
 
+## Comments
 
+Standard comment threads:
+
+[[http://birdhouse.org/software/wp-content/uploads/2008/09/taks-comments.png]]
