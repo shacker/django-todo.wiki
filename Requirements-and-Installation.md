@@ -88,8 +88,8 @@ Alternatively, if you want to install the development version from the repositor
 
 7) Add two links to your site's navigation system:
 ```html
-        <a href="{% url todo-lists %}">To-do Lists</a>
-        <a href="{% url todo-mine %}">My Tasks</a>
+        <a href="{% url 'todo-lists' %}">To-do Lists</a>
+        <a href="{% url 'todo-mine' %}">My Tasks</a>
 ```
 
 8) Log in and access `/todo`
