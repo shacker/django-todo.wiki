@@ -14,7 +14,7 @@ Emails are generated to the assigned-to person when new tasks are created.
 
 Comment threads can be added to tasks. Each participant in a thread receives email when new comments are added.
 
-[[http://birdhouse.org/software/wp-content/uploads/2008/09/main.png]]
+[[http://software.birdhouse.org/wp-content/uploads/2008/09/main.png]]
 
 # Screenshots
 
@@ -22,47 +22,47 @@ Comment threads can be added to tasks. Each participant in a thread receives ema
 
 django-todo is auth-only. You must set up a login system and at least one group before deploying.
 
-[[http://birdhouse.org/software/wp-content/uploads/2008/09/django-todo-login.png]]
+[[http://software.birdhouse.org/wp-content/uploads/2008/09/django-todo-login.png]]
 
-[[http://birdhouse.org/software/wp-content/uploads/2008/09/tasks-permissions.png]]
+[[http://software.birdhouse.org/wp-content/uploads/2008/09/tasks-permissions.png]]
 
 ## List of lists
 
 Show all lists associated with groups to which the current user belongs, or add lists to those groups.
 
-[[http://birdhouse.org/software/wp-content/uploads/2008/09/django-todo-listlists.png]]
+[[http://software.birdhouse.org/wp-content/uploads/2008/09/django-todo-listlists.png]]
 
 ## View/manage a single list
 
 The main workhorse view. Add todo items to a list. Mark items complete or delete items. Drag and drop table rows to set task priorities. Completed items can also be marked undone.
 
-[[http://birdhouse.org/software/wp-content/uploads/2008/09/incomplete.png]]
+[[http://software.birdhouse.org/wp-content/uploads/2008/09/incomplete.png]]
 
 ## Show only tasks assigned to me
 
 Filter across all groups and lists for tasks assigned to the current user.
 
-[[http://birdhouse.org/software/wp-content/uploads/2008/09/django-todo-mytasks.png]]
+[[http://software.birdhouse.org/wp-content/uploads/2008/09/django-todo-mytasks.png]]
 
 Styled with Bootstrap:
-[[http://birdhouse.org/software/wp-content/uploads/2008/09/tasks-assigned.png]]
+[[http://software.birdhouse.org/wp-content/uploads/2008/09/tasks-assigned.png]]
 
 ## JQuery datepicker
 
 Make due date entry easier with JQuery date picker 
 
-[[http://birdhouse.org/software/wp-content/uploads/2008/09/tasks-new.png]]
+[[http://software.birdhouse.org/wp-content/uploads/2008/09/tasks-new.png]]
 
-[[http://birdhouse.org/software/wp-content/uploads/2008/09/main.png]]
+[[http://software.birdhouse.org/wp-content/uploads/2008/09/main.png]]
 
 ## Edit a single task
 
 Modify details for a single task.
 
-[[http://birdhouse.org/software/wp-content/uploads/2008/09/django-todo-edittask.png]]
+[[http://software.birdhouse.org/wp-content/uploads/2008/09/django-todo-edittask.png]]
 
 ## Comments
 
 Standard comment threads:
 
-[[http://birdhouse.org/software/wp-content/uploads/2008/09/taks-comments.png]]
+[[http://software.birdhouse.org/wp-content/uploads/2008/09/taks-comments.png]]
