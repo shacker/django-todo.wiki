@@ -33,7 +33,7 @@ Note that django-todo comes with its own todo/base.html, which extends your mast
 If you use some other name for your main content area, you'll need to override and alter the provided templates.
 
 3) All views are login-required and unauthenticated users will be redirected to the default `/accounts/login`.
-Therefore, you must have a user authentication system (login/logout system) working first. All tasks are "created by" the current user and "assigned to" a specific user (default is same user).
+Therefore, you must have a user authentication system (login/logout system) working first. All tasks are "created by" the current user and can optionally be "assigned to" a specific user. Unassigned tickets appear as belong to "anyone" in the UI.
 
 4) Make sure your project is [[set up to send  email|http://docs.djangoproject.com/en/dev/ref/settings/#email-host]].
 
@@ -106,7 +106,7 @@ Add the following options to `settings.py` and configure as needed:
 TODO_STAFF_ONLY = True
 
 # If you use the "public" ticket filing option, to whom should these tickets be assigned?
-# Must be a valid username in your system. If unset, unassigned tickets go to the first superuser.
+# Must be a valid username in your system. If unset, unassigned tickets go to "Anyone."
 TODO_DEFAULT_ASSIGNEE = 'johndoe'
 
 # If you use the "public" ticket filing option, to which list should these tickets be saved?
