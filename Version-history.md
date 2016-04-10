@@ -4,7 +4,7 @@ The current version number is available from the [todo package](https://github.c
 
 # Version History
 
-**1.6** Clean-up / modernize templates and views.
+**1.6** Allow unassigned ("Anyone") tasks. Clean-up / modernize templates and views.
 
 **1.5** flake8 support, Item note no longer a required field, fix warnings for Django 1.8, Python 2/3-compatible unicode strings, simple search for tasks, get_absolute_url() for items.
 
