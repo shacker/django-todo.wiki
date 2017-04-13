@@ -4,6 +4,8 @@ The current version number is available from the [todo package](https://github.c
 
 # Version History
 
+**1.6.2** Added support for unicode characters in list name/slugs.
+
 **1.6.1** Minor bug fixes.
 
 **1.6** Allow unassigned ("Anyone") tasks. Clean-up / modernize templates and views. Testing infrastructure in place.
