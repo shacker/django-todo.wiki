@@ -5,7 +5,7 @@ Before installing django-todo:
 1) Have an existing Django project site, with media and templates dirs wired up and working. 
 
 2) To take advantage of the ajaxy stuff, you'll need a reference to the main jquery 
-library and jquery-ui (http://jqueryui.com/download) in your project templates. You'll
+library and [jquery-ui](http://jqueryui.com/download) in your project templates. You'll
 also need the [jquery-datepicker](http://jqueryui.com/demos/datepicker/) module.
 
 django-todo supplies a small jquery plugin (for drag-and-drop table sorting) in its own media subdirectory but 
