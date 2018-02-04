@@ -6,7 +6,7 @@ Before installing django-todo:
 
 2) To take advantage of the ajaxy stuff, you'll need a reference to the main jquery 
 library and jquery-ui (http://jqueryui.com/download) in your project templates. You'll
-also need the jquery-datepicker module (http://jqueryui.com/demos/datepicker/).
+also need the [jquery-datepicker](http://jqueryui.com/demos/datepicker/) module.
 
 django-todo supplies a small jquery plugin (for drag-and-drop table sorting) in its own media subdirectory but 
 assumes that jquery, jquery-ui, and jquery-datepicker are already present. Your project templates should 
@@ -26,7 +26,7 @@ so your project's base templates must include:
 
 `{% block extrahead %}{% endblock %}`
 
-Note that django-todo comes with its own todo/base.html, which extends your master base.html. All content lives inside of:
+Note that django-todo comes with its own `todo/base.html`, which extends your master `base.html`. All content lives inside of:
 
 `{% block content %}{% endblock %}`
 
